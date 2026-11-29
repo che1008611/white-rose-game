@@ -1,0 +1,178 @@
+/* ============================================================
+   base.css - White Rose Battle (白蔷薇会战)
+   Core variables, reset, game root, screens, buttons, loading
+   ============================================================ */
+
+/* --- CSS Variables --- */
+:root {
+    --color-bg: #0a0a1a;
+    --color-primary: #c8a8ff;
+    --color-accent: #ffb7c5;
+    --color-gold: #ffd700;
+    --color-text: #e8e0f0;
+    --color-text-dim: #8888aa;
+    --color-danger: #ff4466;
+    --color-success: #44ff88;
+    --color-panel: rgba(10, 10, 30, 0.85);
+    --color-panel-border: rgba(200, 168, 255, 0.3);
+}
+
+/* --- Reset --- */
+*, *::before, *::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* --- Body --- */
+body {
+    background: #000;
+    overflow: hidden;
+    font-family: 'Microsoft YaHei', sans-serif;
+}
+
+/* --- Game Root (1280x720 fixed, centered) --- */
+#game-root {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    width: 1280px;
+    height: 720px;
+    transform: translate(-50%, -50%);
+    overflow: hidden;
+    background: var(--color-bg);
+    visibility: visible;
+}
+
+/* --- Screen transitions --- */
+.screen {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.35s;
+}
+
+.screen.active {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+/* --- Modal overlay screens --- */
+.screen-modal {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 100;
+    display: none;
+}
+
+.modal-backdrop {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6);
+}
+
+/* --- Buttons --- */
+.btn {
+    padding: 10px 24px;
+    border: 1px solid var(--color-panel-border);
+    background: var(--color-panel);
+    color: var(--color-text);
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: all 0.2s;
+}
+
+.btn:hover {
+    background: rgba(200, 168, 255, 0.2);
+    border-color: var(--color-primary);
+}
+
+.btn:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, #6a4c93, #c8a8ff);
+    border-color: var(--color-primary);
+    color: #fff;
+}
+
+.btn-ghost {
+    background: transparent;
+    border-color: var(--color-panel-border);
+}
+
+.btn-lg {
+    padding: 14px 40px;
+    font-size: 16px;
+}
+
+/* --- Background image helper --- */
+.bg-img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* --- Loading Screen --- */
+#loading-screen {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: var(--color-bg);
+    z-index: 9999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+#loading-screen.hidden {
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.5s;
+}
+
+.loading-title {
+    font-size: 48px;
+    color: var(--color-primary);
+    text-shadow: 0 0 20px rgba(200, 168, 255, 0.5);
+}
+
+.loading-bar-container {
+    width: 300px;
+    height: 6px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 3px;
+    margin: 20px 0;
+}
+
+.loading-bar {
+    height: 100%;
+    background: linear-gradient(90deg, var(--color-primary), var(--color-accent));
+    border-radius: 3px;
+    width: 0%;
+    transition: width 0.3s;
+}
+
+.loading-text {
+    color: var(--color-text-dim);
+    font-size: 14px;
+}

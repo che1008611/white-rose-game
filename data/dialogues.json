@@ -1,0 +1,207 @@
+{
+  "d_first_day": {
+    "title": "入学第一天",
+    "background": "academy_corridor",
+    "lines": [
+      { "speaker": "heroine", "text": "欢迎来到艾尔德拉军事学院，新生。从今天起，你将在这里接受为期四个月的训练。" },
+      { "speaker": "heroine", "text": "我叫白蔷薇，骑士团团长，也是你们这届的总负责人。" },
+      { "speaker": "luna", "text": "那边的书架……啊，抱歉，我在找一本禁书目录。我是露娜，图书馆管理员。" },
+      { "speaker": "kaito", "text": "别紧张。我是海斗，战术教官。在这里，脑子比肌肉好用。" },
+      { "speaker": "heroine", "text": "明天开始选课。剑术、魔法、战术，三门主修，每周选两门。" },
+      { "speaker": "heroine", "text": "月底有考核。别让我失望。" }
+    ]
+  },
+  "d_sword_10": {
+    "title": "剑术入门",
+    "background": "training_ground",
+    "lines": [
+      { "speaker": "kaito", "text": "挥剑一百次和挥剑一次没区别，如果你不动脑子。" },
+      { "speaker": "kaito", "text": "剑术是距离的艺术。先学会站在正确的地方，再谈砍中对手。" },
+      { "speaker": "heroine", "text": "基础不错。继续保持。" }
+    ]
+  },
+  "d_sword_25": {
+    "title": "见习剑士",
+    "background": "training_ground",
+    "lines": [
+      { "speaker": "kaito", "text": "你终于不是靠蛮力在挥剑了。" },
+      { "speaker": "kaito", "text": "这个技巧叫'强力斩击'，把全身力道集中在一击上。" },
+      { "speaker": "heroine", "text": "我授予你'见习剑士'的称号。继续努力。" }
+    ],
+    "effects": { "learn_skill": "power_slash", "title": "见习剑士" }
+  },
+  "d_magic_10": {
+    "title": "魔法启蒙",
+    "background": "library",
+    "lines": [
+      { "speaker": "luna", "text": "魔力不是燃料，是语言。你要学会对它说话。" },
+      { "speaker": "luna", "text": "先试试最基础的火球术式。别烧伤窗帘。" },
+      { "speaker": "luna", "text": "……窗帘没事吧？" }
+    ]
+  },
+  "d_magic_25": {
+    "title": "见习法师",
+    "background": "library",
+    "lines": [
+      { "speaker": "luna", "text": "你的魔力控制力进步很快。" },
+      { "speaker": "luna", "text": "这个'火焰箭'术式送给你。记住，火越小，控制越难。" },
+      { "speaker": "luna", "text": "这是见习法师的证明。别骄傲。" }
+    ],
+    "effects": { "learn_skill": "fire_bolt", "title": "见习法师" }
+  },
+  "d_strategy_10": {
+    "title": "初识兵法",
+    "background": "library",
+    "lines": [
+      { "speaker": "kaito", "text": "战争是政治的延续。但在这里，战争是数学。" },
+      { "speaker": "kaito", "text": "补给、地形、士气、时间——算清这些，你就赢了一半。" },
+      { "speaker": "kaito", "text": "你的推演报告我看了，思路清晰。" }
+    ]
+  },
+  "d_strategy_25": {
+    "title": "见习参谋",
+    "background": "library",
+    "lines": [
+      { "speaker": "kaito", "text": "能在混乱中看出关键节点，是参谋的本事。" },
+      { "speaker": "kaito", "text": "'战术洞察'可以让你更快找到对手的破绽。" },
+      { "speaker": "kaito", "text": "见习参谋。这个称号不是结束，是开始。" }
+    ],
+    "effects": { "learn_skill": "tactical_eye", "title": "见习参谋" }
+  },
+  "d_luna_intro": {
+    "title": "图书馆偶遇",
+    "background": "library",
+    "lines": [
+      { "speaker": "luna", "text": "又是你。你也喜欢来图书馆躲清静吗？" },
+      { "speaker": "luna", "text": "这本书借给你。算是……欢迎礼物？" },
+      { "speaker": "luna", "text": "别弄丢了，我在最后一页做了笔记。" }
+    ],
+    "effects": { "relation": { "luna": 10 } }
+  },
+  "d_stress_high": {
+    "title": "压力过大",
+    "background": "infirmary",
+    "lines": [
+      { "speaker": "sakura", "text": "你的魔力波动很乱，压力太大了。" },
+      { "speaker": "sakura", "text": "休息一天吧。学院不会因为你少练一天就倒塌。" },
+      { "speaker": "sakura", "text": "记住，活着才能毕业。" }
+    ],
+    "effects": { "stress": -10 }
+  },
+  "d_exam_intro": {
+    "title": "月末考核",
+    "background": "training_ground",
+    "lines": [
+      { "speaker": "heroine", "text": "月末考核。拿出你们这一个月学到的东西。" },
+      { "speaker": "heroine", "text": "考核以战力评定为准。准备好技能，然后开始。" },
+      { "speaker": "kaito", "text": "别紧张，只是训练木桩和模拟对手。" },
+      { "speaker": "luna", "text": "我会在旁边看着。加油。" }
+    ]
+  },
+  "d_exam_final": {
+    "title": "最终考核",
+    "background": "training_ground",
+    "lines": [
+      { "speaker": "heroine", "text": "四个月的努力，就看今天。" },
+      { "speaker": "heroine", "text": "我不会手下留情。让我看看，你是否有资格站在白蔷薇骑士团身边。" },
+      { "speaker": "luna", "text": "小心，团长的剑很快。" }
+    ]
+  },
+  "d_exam_result_s": {
+    "title": "完美通过",
+    "background": "training_ground",
+    "lines": [
+      { "speaker": "heroine", "text": "完美。你是我这个月见过最出色的新生。" },
+      { "speaker": "heroine", "text": "这是给你的奖励。继续前进。" }
+    ]
+  },
+  "d_exam_result_a": {
+    "title": "优秀通过",
+    "background": "training_ground",
+    "lines": [
+      { "speaker": "heroine", "text": "很好。你的实力已经超出了大多数同龄人。" },
+      { "speaker": "kaito", "text": "下个月可以试着挑战更高难度了。" }
+    ]
+  },
+  "d_exam_result_b": {
+    "title": "勉强通过",
+    "background": "training_ground",
+    "lines": [
+      { "speaker": "kaito", "text": "通过了。但赢得不漂亮。" },
+      { "speaker": "kaito", "text": "下个月加把劲。" }
+    ]
+  },
+  "d_exam_result_c": {
+    "title": "考核失败",
+    "background": "training_ground",
+    "lines": [
+      { "speaker": "heroine", "text": "不合格。" },
+      { "speaker": "heroine", "text": "但考核不是终点。去训练，下个月再来。" }
+    ]
+  },
+  "d_bond_level_5_luna": {
+    "title": "露娜的关心",
+    "background": "library",
+    "lines": [
+      { "speaker": "luna", "text": "这本书……我借给你很久了。" },
+      { "speaker": "luna", "text": "算了，送你吧。以后常来图书馆。" }
+    ],
+    "effects": { "learn_skill": "luna_support" }
+  },
+  "d_bond_level_10_luna": {
+    "title": "共同研究",
+    "background": "library",
+    "lines": [
+      { "speaker": "luna", "text": "我发现了一个有趣的术式。想一起试试吗？" },
+      { "speaker": "luna", "text": "你的魔力配合我的引导，威力会提升不少。" }
+    ]
+  },
+  "d_bond_level_20_luna": {
+    "title": "禁书区的秘密",
+    "background": "library",
+    "lines": [
+      { "speaker": "luna", "text": "跟我来。别出声。" },
+      { "speaker": "luna", "text": "禁书区有一本关于太和之术的记载……我只相信你。" }
+    ]
+  },
+  "d_bond_level_30_luna": {
+    "title": "并肩之人",
+    "background": "library",
+    "lines": [
+      { "speaker": "luna", "text": "如果毕业以后，你愿意和我一起去一趟古代遗迹吗？" },
+      { "speaker": "luna", "text": "不是以同学的身份。是以……同伴的身份。" }
+    ]
+  },
+  "d_bond_level_5_heroine": {
+    "title": "团长的关注",
+    "background": "training_ground",
+    "lines": [
+      { "speaker": "heroine", "text": "我注意到你了。不是每个人都能引起我的注意。" },
+      { "speaker": "heroine", "text": "别辜负我的期待。" }
+    ]
+  },
+  "d_bond_level_10_heroine": {
+    "title": "特别指导",
+    "background": "training_ground",
+    "lines": [
+      { "speaker": "heroine", "text": "放学后留下来。我给你单独指导一小时。" },
+      { "speaker": "heroine", "text": "这一小时，抵得上你练一周。" }
+    ]
+  },
+  "d_bond_level_20_heroine": {
+    "title": "骑士团的邀请",
+    "background": "training_ground",
+    "lines": [
+      { "speaker": "heroine", "text": "白蔷薇骑士团需要新人。" },
+      { "speaker": "heroine", "text": "我在考虑推荐你。但前提是，你能通过最终考核。" }
+    ]
+  },
+  "d_bond_level_30_heroine": {
+    "title": "并肩而战",
+    "background": "training_ground",
+    "lines": [
+      { "speaker": "heroine", "text": "你证明了自己。" },
+      { "speaker": "heroine", "text": "从今天起，你是我的副官。无论发生什么，我都会站在你身边。" }
+    ]
+  }
+}

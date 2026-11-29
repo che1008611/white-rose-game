@@ -1,0 +1,114 @@
+{
+  "skills": [
+    {
+      "id": "power_slash",
+      "name": "强力斩击",
+      "course": "sword",
+      "unlock_progress": 25,
+      "element": "physical",
+      "power": 1.2,
+      "battle_mult": 1.1,
+      "description": "集中全身力量的斩击，提高单次攻击威力。"
+    },
+    {
+      "id": "cleave",
+      "name": "横扫",
+      "course": "sword",
+      "unlock_progress": 50,
+      "element": "physical",
+      "power": 1.5,
+      "battle_mult": 1.15,
+      "description": "横向大范围斩击，适合对付多个敌人。"
+    },
+    {
+      "id": "sword_aura",
+      "name": "剑气斩",
+      "course": "sword_advanced",
+      "unlock_progress": 60,
+      "element": "physical",
+      "power": 2.0,
+      "battle_mult": 1.25,
+      "description": "将剑气外放，进行中距离攻击。"
+    },
+    {
+      "id": "fire_bolt",
+      "name": "火焰箭",
+      "course": "magic",
+      "unlock_progress": 25,
+      "element": "fire",
+      "power": 1.2,
+      "battle_mult": 1.1,
+      "description": "发射一支火焰箭，对敌人造成魔法伤害。"
+    },
+    {
+      "id": "ice_spike",
+      "name": "冰封术",
+      "course": "magic",
+      "unlock_progress": 50,
+      "element": "ice",
+      "power": 1.5,
+      "battle_mult": 1.15,
+      "description": "召唤冰刺攻击敌人，有一定控制效果。"
+    },
+    {
+      "id": "elemental_burst",
+      "name": "元素爆发",
+      "course": "magic_element",
+      "unlock_progress": 60,
+      "element": "fire",
+      "power": 2.0,
+      "battle_mult": 1.25,
+      "description": "调动四元素之力，造成大范围魔法伤害。"
+    },
+    {
+      "id": "tactical_eye",
+      "name": "战术洞察",
+      "course": "strategy",
+      "unlock_progress": 25,
+      "element": "strategy",
+      "power": 0.5,
+      "battle_mult": 1.2,
+      "description": "发现对手弱点，提升全队战斗效率。"
+    },
+    {
+      "id": "weakness_probe",
+      "name": "弱点看破",
+      "course": "strategy",
+      "unlock_progress": 50,
+      "element": "strategy",
+      "power": 0.8,
+      "battle_mult": 1.3,
+      "description": "精准找到对手破绽，大幅提高伤害。"
+    },
+    {
+      "id": "blitz_order",
+      "name": "疾袭号令",
+      "course": "strategy_offense",
+      "unlock_progress": 60,
+      "element": "strategy",
+      "power": 1.0,
+      "battle_mult": 1.35,
+      "description": "发出突击指令，全队速度大幅提升。"
+    },
+    {
+      "id": "luna_support",
+      "name": "露娜的辅助",
+      "course": "bond",
+      "unlock_progress": 5,
+      "element": "magic",
+      "power": 1.0,
+      "battle_mult": 1.15,
+      "description": "露娜在战斗中提供魔力支援，提升魔法伤害。"
+    },
+    {
+      "id": "heroine_support",
+      "name": "团长的庇护",
+      "course": "bond",
+      "unlock_progress": 5,
+      "element": "physical",
+      "power": 1.0,
+      "battle_mult": 1.15,
+      "description": "白蔷薇在战斗中掩护你，提升物理伤害。"
+    }
+  ]
+}

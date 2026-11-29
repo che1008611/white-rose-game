@@ -1,0 +1,290 @@
+{
+  "main_courses": [
+    {
+      "id": "sword",
+      "name": "剑术基础",
+      "type": "main",
+      "max_progress": 50,
+      "per_week_progress": 25,
+      "attribute_gain_per_week": 8,
+      "stress_cost": 5,
+      "description": "学习基础的剑术技巧，提升战斗能力",
+      "specializations": ["sword_advanced", "sword_duel", "sword_tactics"],
+      "milestone_texts": {
+        "10": "你第一次成功格挡了教官的攻击，手腕的震颤让你意识到——剑不只是用来砍的，更是用来听的。",
+        "20": "步伐开始变得自然。你的身体记住了什么时候该前进，什么时候该后撤。",
+        "30": "今天你第一次在对练中占了上风。对手的眼神变了——从耐心教导变成了认真应对。",
+        "40": "剑已经不像是工具了，更像是手臂的延伸。",
+        "50": "基础剑术课程结业。教官在你的档案上写下'可塑之才'四个字。"
+      },
+      "milestone_rewards": {
+        "25": { "skill": "power_slash", "title": "见习剑士" }
+      }
+    },
+    {
+      "id": "magic",
+      "name": "魔法入门",
+      "type": "main",
+      "max_progress": 50,
+      "per_week_progress": 25,
+      "attribute_gain_per_week": 8,
+      "stress_cost": 5,
+      "description": "掌握基础魔法理论，提升魔法亲和力",
+      "specializations": ["magic_element", "magic_heal", "magic_barrier"],
+      "milestone_texts": {
+        "10": "你第一次成功凝聚了魔力光球。虽然只维持了三秒，但那种指尖发烫的感觉让你心跳加速。",
+        "20": "元素亲和力测试出来了——你的火属性偏高。",
+        "30": "你开始能感知到周围魔力的流动。",
+        "40": "第一次施放了完整的二阶法术。魔力消耗比预想的大，但你控制住了。",
+        "50": "魔法入门结业。露娜递给你一份元素魔法进修的推荐信。"
+      },
+      "milestone_rewards": {
+        "25": { "skill": "fire_bolt", "title": "见习法师" }
+      }
+    },
+    {
+      "id": "strategy",
+      "name": "战术谋略",
+      "type": "main",
+      "max_progress": 50,
+      "per_week_progress": 25,
+      "attribute_gain_per_week": 8,
+      "stress_cost": 5,
+      "description": "学习兵法与战术，提升指挥能力",
+      "specializations": ["strategy_offense", "strategy_defense", "strategy_logistics"],
+      "milestone_texts": {
+        "10": "海斗教官让你分析一场三百年前的战役。你的结论和他教案上的不一样——他说'有道理'。",
+        "20": "你开始下意识地观察地形。走廊的拐角、食堂的出入口——都变成了战术要素。",
+        "30": "第一次在沙盘推演中击败了海斗。",
+        "40": "你发现自己能在脑中同时追踪多个变量。",
+        "50": "战术课结业。海斗给了你一本手写笔记。"
+      },
+      "milestone_rewards": {
+        "25": { "skill": "tactical_eye", "title": "见习参谋" }
+      }
+    }
+  ],
+  "specializations": [
+    {
+      "id": "sword_advanced",
+      "name": "高阶剑术",
+      "type": "specialization",
+      "parent": "sword",
+      "max_progress": 100,
+      "per_week_progress": 20,
+      "attribute_gain_per_week": 5,
+      "stress_cost": 6,
+      "description": "掌握传说中的剑术奥义",
+      "unlock_condition": "sword >= 50",
+      "milestone_texts": {
+        "60": "你接触到了剑气的外放技巧。第一次尝试，剑气飞出三米就散了——但那三米是真的。",
+        "70": "剑气的控制精度提升了。",
+        "80": "今天你用剑气切断了飞来的木箭。团长目睹了这一幕。",
+        "90": "团长亲自和你对练了一局。你输了，但撑了十二招。",
+        "100": "高阶剑术修习圆满。团长说'你已经可以教别人了'。"
+      },
+      "milestone_rewards": {
+        "60": { "skill": "sword_aura" }
+      }
+    },
+    {
+      "id": "sword_duel",
+      "name": "决斗技巧",
+      "type": "specialization",
+      "parent": "sword",
+      "max_progress": 100,
+      "per_week_progress": 20,
+      "attribute_gain_per_week": 5,
+      "stress_cost": 6,
+      "description": "一对一战斗中的致胜之道",
+      "unlock_condition": "sword >= 50",
+      "milestone_texts": {
+        "60": "你学会了对峙时的呼吸节奏。",
+        "70": "读招的能力在增强。",
+        "80": "今天你在决斗中用了假动作。对手上当了。",
+        "90": "决斗课的模拟对手已经不够用了。",
+        "100": "决斗技巧大成。你的名字开始出现在学院赌盘的赔率表上。"
+      },
+      "milestone_rewards": {
+        "60": { "skill": "parry_stance" }
+      }
+    },
+    {
+      "id": "sword_tactics",
+      "name": "剑阵战术",
+      "type": "specialization",
+      "parent": "sword",
+      "max_progress": 100,
+      "per_week_progress": 20,
+      "attribute_gain_per_week": 5,
+      "stress_cost": 6,
+      "description": "多人协同剑术作战",
+      "unlock_condition": "sword >= 50",
+      "milestone_texts": {
+        "60": "第一次三人编队训练。",
+        "70": "编队的默契在形成。",
+        "80": "五人剑阵第一次完整跑通。",
+        "90": "你在剑阵中担任过所有位置。",
+        "100": "剑阵战术修习完成。教官说你适合当阵型指挥。"
+      },
+      "milestone_rewards": {
+        "60": { "skill": "formation_break" }
+      }
+    },
+    {
+      "id": "magic_element",
+      "name": "元素魔法",
+      "type": "specialization",
+      "parent": "magic",
+      "max_progress": 100,
+      "per_week_progress": 20,
+      "attribute_gain_per_week": 5,
+      "stress_cost": 6,
+      "description": "掌控火水风地四大元素",
+      "unlock_condition": "magic >= 50",
+      "milestone_texts": {
+        "60": "火元素终于听话了。",
+        "70": "水元素的流动性让你着迷。",
+        "80": "风元素和火元素的组合施法第一次成功。",
+        "90": "四元素循环施法——火→风→水→地，连续不断。",
+        "100": "元素魔法圆满。露娜说你的火属性天赋在近百年学生中排前十。"
+      },
+      "milestone_rewards": {
+        "60": { "skill": "elemental_burst" }
+      }
+    },
+    {
+      "id": "magic_heal",
+      "name": "治愈魔法",
+      "type": "specialization",
+      "parent": "magic",
+      "max_progress": 100,
+      "per_week_progress": 20,
+      "attribute_gain_per_week": 5,
+      "stress_cost": 6,
+      "description": "治愈伤痛与净化诅咒",
+      "unlock_condition": "magic >= 50",
+      "milestone_texts": {
+        "60": "第一次治愈成功了——虽然只是手指上的小切口。",
+        "70": "樱花让你试着治愈更深的伤口。",
+        "80": "你学会了净化术。",
+        "90": "第一次在紧急情况下治愈了一个重伤的同学。",
+        "100": "治愈魔法修习完成。樱花说'以后你就是我的搭档了'。"
+      },
+      "milestone_rewards": {
+        "60": { "skill": "group_heal" }
+      }
+    },
+    {
+      "id": "magic_barrier",
+      "name": "结界魔法",
+      "type": "specialization",
+      "parent": "magic",
+      "max_progress": 100,
+      "per_week_progress": 20,
+      "attribute_gain_per_week": 5,
+      "stress_cost": 6,
+      "description": "设置防护结界与陷阱",
+      "unlock_condition": "magic >= 50",
+      "milestone_texts": {
+        "60": "第一个结界维持了十秒就碎了。",
+        "70": "结界的厚度和范围可以调节了。",
+        "80": "学会了三层叠加结界。",
+        "90": "陷阱型结界第一次在模拟战中起作用。",
+        "100": "结界魔法圆满。你被邀请参与学院防御结界的维护工作。"
+      },
+      "milestone_rewards": {
+        "60": { "skill": "reflect_barrier" }
+      }
+    },
+    {
+      "id": "strategy_offense",
+      "name": "进攻战术",
+      "type": "specialization",
+      "parent": "strategy",
+      "max_progress": 100,
+      "per_week_progress": 20,
+      "attribute_gain_per_week": 5,
+      "stress_cost": 6,
+      "description": "制定进攻计划与奇袭",
+      "unlock_condition": "strategy >= 50",
+      "milestone_texts": {
+        "60": "第一次完整的进攻推演。",
+        "70": "奇袭战术的时机把握越来越准。",
+        "80": "多兵种协同进攻在沙盘上跑通了。",
+        "90": "海斗开始让你设计对抗他教案的进攻方案。",
+        "100": "进攻战术修习完成。海斗说他会选择撤退。"
+      },
+      "milestone_rewards": {
+        "60": { "skill": "blitz_order" }
+      }
+    },
+    {
+      "id": "strategy_defense",
+      "name": "防守战术",
+      "type": "specialization",
+      "parent": "strategy",
+      "max_progress": 100,
+      "per_week_progress": 20,
+      "attribute_gain_per_week": 5,
+      "stress_cost": 6,
+      "description": "城池防御与阵地战",
+      "unlock_condition": "strategy >= 50",
+      "milestone_texts": {
+        "60": "防御阵型的第一课：撤退不是败北。",
+        "70": "学会了利用地形建立防线。",
+        "80": "多层防御体系第一次在推演中挡住了三倍兵力。",
+        "90": "反包围战术成熟了。",
+        "100": "防守战术圆满。你被推荐参与学院年度防御演习的设计。"
+      },
+      "milestone_rewards": {
+        "60": { "skill": "fortress_stance" }
+      }
+    },
+    {
+      "id": "strategy_logistics",
+      "name": "后勤管理",
+      "type": "specialization",
+      "parent": "strategy",
+      "max_progress": 100,
+      "per_week_progress": 20,
+      "attribute_gain_per_week": 5,
+      "stress_cost": 6,
+      "description": "资源调配与补给线",
+      "unlock_condition": "strategy >= 50",
+      "milestone_texts": {
+        "60": "第一次意识到'打仗就是打后勤'不是一句空话。",
+        "70": "学会了计算补给消耗率。",
+        "80": "补给线保护方案在推演中经受住了考验。",
+        "90": "后勤调度的效率提升了。",
+        "100": "后勤管理修习完成。铁心大叔找你聊了半天。"
+      },
+      "milestone_rewards": {
+        "60": { "skill": "supply_line" }
+      }
+    },
+    {
+      "id": "taihe_secret",
+      "name": "太和秘传",
+      "type": "taihe",
+      "parent": null,
+      "max_progress": 100,
+      "per_week_progress": 15,
+      "attribute_gain_per_week": 4,
+      "stress_cost": 4,
+      "description": "传说中的太和之术，需要在特定主线进度后解锁",
+      "unlock_condition": "main_story >= 3",
+      "milestone_texts": {
+        "10": "太和之术的第一页写着'万物负阴而抱阳'。",
+        "20": "第一次成功调动了太和之气。",
+        "30": "太和之气可以同时增强物理和魔法能力。",
+        "40": "一次太和呼吸让你的伤势恢复速度提升了一倍。",
+        "50": "太和之术的入门阶段完成。"
+      },
+      "milestone_rewards": {
+        "25": { "skill": "taihe_breath" }
+      }
+    }
+  ],
+  "taihe_courses": []
+}

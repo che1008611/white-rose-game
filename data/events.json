@@ -1,0 +1,123 @@
+[
+  {
+    "id": "first_day",
+    "name": "入学第一天",
+    "type": "main_story",
+    "priority": 100,
+    "trigger": { "week": 1, "phase": "after_notes" },
+    "dialogue_id": "d_first_day",
+    "effects": {}
+  },
+  {
+    "id": "sword_milestone_10",
+    "name": "剑术入门",
+    "type": "course_milestone",
+    "priority": 50,
+    "trigger": { "course": "sword", "progress": 10, "phase": "after_notes" },
+    "dialogue_id": "d_sword_10",
+    "effects": {}
+  },
+  {
+    "id": "sword_milestone_25",
+    "name": "见习剑士",
+    "type": "course_milestone",
+    "priority": 55,
+    "trigger": { "course": "sword", "progress": 25, "phase": "after_notes" },
+    "dialogue_id": "d_sword_25",
+    "effects": { "learn_skill": "power_slash", "set_title": "见习剑士" }
+  },
+  {
+    "id": "magic_milestone_10",
+    "name": "魔法启蒙",
+    "type": "course_milestone",
+    "priority": 50,
+    "trigger": { "course": "magic", "progress": 10, "phase": "after_notes" },
+    "dialogue_id": "d_magic_10",
+    "effects": {}
+  },
+  {
+    "id": "magic_milestone_25",
+    "name": "见习法师",
+    "type": "course_milestone",
+    "priority": 55,
+    "trigger": { "course": "magic", "progress": 25, "phase": "after_notes" },
+    "dialogue_id": "d_magic_25",
+    "effects": { "learn_skill": "fire_bolt", "set_title": "见习法师" }
+  },
+  {
+    "id": "strategy_milestone_10",
+    "name": "初识兵法",
+    "type": "course_milestone",
+    "priority": 50,
+    "trigger": { "course": "strategy", "progress": 10, "phase": "after_notes" },
+    "dialogue_id": "d_strategy_10",
+    "effects": {}
+  },
+  {
+    "id": "strategy_milestone_25",
+    "name": "见习参谋",
+    "type": "course_milestone",
+    "priority": 55,
+    "trigger": { "course": "strategy", "progress": 25, "phase": "after_notes" },
+    "dialogue_id": "d_strategy_25",
+    "effects": { "learn_skill": "tactical_eye", "set_title": "见习参谋" }
+  },
+  {
+    "id": "luna_intro",
+    "name": "图书馆偶遇",
+    "type": "character",
+    "priority": 30,
+    "trigger": { "week": 2, "phase": "weekend", "location": "library" },
+    "dialogue_id": "d_luna_intro",
+    "effects": { "relation": { "luna": 10 } }
+  },
+  {
+    "id": "stress_high",
+    "name": "压力过大",
+    "type": "warning",
+    "priority": 60,
+    "trigger": { "stress": 80, "phase": "after_notes" },
+    "dialogue_id": "d_stress_high",
+    "effects": { "stress": -10 }
+  },
+  {
+    "id": "exam_week4",
+    "name": "第一月末考核",
+    "type": "exam",
+    "priority": 90,
+    "trigger": { "week": 4, "phase": "after_notes" },
+    "dialogue_id": "d_exam_intro",
+    "effects": {},
+    "battle_id": "exam_week4"
+  },
+  {
+    "id": "exam_week8",
+    "name": "第二月末考核",
+    "type": "exam",
+    "priority": 90,
+    "trigger": { "week": 8, "phase": "after_notes" },
+    "dialogue_id": "d_exam_intro",
+    "effects": {},
+    "battle_id": "exam_week8"
+  },
+  {
+    "id": "exam_week12",
+    "name": "第三月末考核",
+    "type": "exam",
+    "priority": 90,
+    "trigger": { "week": 12, "phase": "after_notes" },
+    "dialogue_id": "d_exam_intro",
+    "effects": {},
+    "battle_id": "exam_week12"
+  },
+  {
+    "id": "exam_week16",
+    "name": "最终考核",
+    "type": "exam",
+    "priority": 90,
+    "trigger": { "week": 16, "phase": "after_notes" },
+    "dialogue_id": "d_exam_final",
+    "effects": {},
+    "battle_id": "exam_week16"
+  }
+]

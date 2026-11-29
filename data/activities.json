@@ -1,0 +1,63 @@
+{
+  "locations": [
+    {
+      "id": "training_ground",
+      "name": "训练场",
+      "description": "进行军事训练的地方",
+      "activities": [
+        { "id": "spar", "name": "实战对练", "cost": { "stress": 5 }, "reward": { "sword": 6 }, "description": "与同伴进行实战对练，提升剑术" },
+        { "id": "meditate", "name": "冥想", "cost": { "stress": -5 }, "reward": { "magic": 4 }, "description": "静心冥想，恢复精神" },
+        { "id": "guard_duty", "name": "护卫值班", "cost": { "stress": 8 }, "reward": { "money": 25 }, "description": "担任训练场护卫，赚取佣金", "unlock_condition": { "week_min": 2 } }
+      ]
+    },
+    {
+      "id": "library",
+      "name": "图书馆",
+      "description": "查阅各类书籍的地方",
+      "activities": [
+        { "id": "read_strategy", "name": "阅读兵法", "cost": { "stress": 3 }, "reward": { "strategy": 8 }, "description": "研读古代兵法著作" },
+        { "id": "research_magic", "name": "研究魔法典籍", "cost": { "stress": 3 }, "reward": { "magic": 6 }, "description": "钻研深奥的魔法理论" },
+        { "id": "copy_books", "name": "抄写典籍", "cost": { "stress": 4 }, "reward": { "money": 15, "strategy": 2 }, "description": "为图书馆抄写古籍副本，赚取稿费兼修学问", "unlock_condition": { "week_min": 2 } }
+      ]
+    },
+    {
+      "id": "tavern",
+      "name": "酒馆",
+      "description": "休闲放松的场所",
+      "activities": [
+        { "id": "drink", "name": "小酌一杯", "cost": { "money": 20, "stress": -10 }, "reward": {}, "description": "喝杯酒放松身心" },
+        { "id": "gossip", "name": "打探消息", "cost": { "money": 10 }, "reward": {}, "description": "在酒馆中收集情报" },
+        { "id": "perform", "name": "表演助兴", "cost": { "stress": 6 }, "reward": { "money": 30 }, "description": "在酒馆表演剑术或魔法助兴，赚取赏钱", "unlock_condition": { "week_min": 3, "attr_min": { "any": 10 } } }
+      ]
+    },
+    {
+      "id": "blacksmith",
+      "name": "铁匠铺",
+      "description": "装备打造与修理",
+      "activities": [
+        { "id": "repair", "name": "修理装备", "cost": { "money": 30 }, "reward": {}, "description": "修理损坏的装备" },
+        { "id": "upgrade", "name": "强化武器", "cost": { "money": 50 }, "reward": { "sword": 4 }, "description": "提升武器的品质" },
+        { "id": "assist_forge", "name": "铁匠帮工", "cost": { "stress": 10 }, "reward": { "money": 35 }, "description": "帮铁心大叔打铁，力气活但报酬不错", "unlock_condition": { "week_min": 2 } }
+      ]
+    },
+    {
+      "id": "garden",
+      "name": "花园",
+      "description": "美丽的学院花园",
+      "activities": [
+        { "id": "walk", "name": "散步", "cost": { "stress": -8 }, "reward": {}, "description": "在花园中散步放松" },
+        { "id": "date", "name": "邀约同伴", "cost": { "money": 15, "stress": -5 }, "reward": {}, "description": "邀请同伴一起散步，增进感情" },
+        { "id": "herb_gathering", "name": "采集草药", "cost": { "stress": 3 }, "reward": { "money": 20 }, "description": "在花园角落采集药草，卖给治愈术士", "unlock_condition": { "week_min": 3 } }
+      ]
+    },
+    {
+      "id": "infirmary",
+      "name": "医务室",
+      "description": "学院的治疗场所",
+      "activities": [
+        { "id": "rest", "name": "静养", "cost": { "money": 10 }, "reward": {}, "description": "在医务室休息，大幅降低压力", "cost_extra": { "stress": -20 } },
+        { "id": "assist_heal", "name": "协助治疗", "cost": { "stress": 6 }, "reward": { "money": 25, "magic": 2 }, "description": "协助樱花处理轻伤患者，赚钱兼修治愈术", "unlock_condition": { "week_min": 3, "attr_min": { "magic": 10 } } }
+      ]
+    }
+  ]
+}

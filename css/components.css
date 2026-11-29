@@ -1,0 +1,19 @@
+/* ============================================================
+   components.css - White Rose Battle (白蔷薇会战)
+   Component-specific styles loaded here as needed.
+   ============================================================ */
+
+/*
+ * This file is reserved for component-specific styles that
+ * do not fit within base.css (core/reset/variables) or
+ * layout.css (screen layouts, HUD, panels, animations).
+ *
+ * Examples of styles that belong here:
+ *   - Custom tooltip components
+ *   - Notification popups
+ *   - Reusable card components
+ *   - Icon button variants
+ *   - Transition helper classes
+ *
+ * Add new component styles below as the project grows.
+ */

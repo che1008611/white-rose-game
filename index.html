@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>白蔷薇会战</title>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <style>
+    /* === 射击战斗屏 HUD（自包含，仅作用于 screen-battle 内元素） === */
+    #screen-battle { background: #0a0a1a; }
+    #game-canvas {
+      position: absolute; top: 0; left: 0;
+      width: 100%; height: 100%;
+      display: block; image-rendering: pixelated;
+    }
+    #battle-hud {
+      position: absolute; inset: 0;
+      pointer-events: none;
+      font-family: 'Microsoft YaHei', sans-serif;
+      color: #fff;
+    }
+    #battle-hud .hud-top {
+      position: absolute; top: 12px; left: 16px; right: 16px;
+      display: flex; gap: 24px; font-size: 18px; font-weight: bold;
+      text-shadow: 0 2px 4px #000;
+    }
+    #battle-hud .hud-top span::before { opacity: .7; font-weight: normal; margin-right: 4px; }
+    #game-time::before { content: '⏱'; }
+    #kill-count::before { content: '💀'; }
+    #player-level::before { content: 'LV'; }
+    #battle-hud .hud-bottom {
+      position: absolute; bottom: 14px; left: 16px; right: 16px;
+      display: flex; flex-direction: column; gap: 6px;
+    }
+    #player-hp {
+      position: relative; height: 18px; width: 280px;
+      background: rgba(0,0,0,.5); border: 1px solid rgba(255,255,255,.3); border-radius: 9px; overflow: hidden;
+    }
+    #player-hp-fill { height: 100%; width: 100%; background: linear-gradient(90deg,#00ff88,#00ccff); transition: width .15s; }
+    #player-hp-text {
+      position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;
+      font-size: 12px; text-shadow: 0 1px 2px #000;
+    }
+    #exp-bar {
+      height: 8px; width: 280px; background: rgba(0,0,0,.5);
+      border-radius: 4px; overflow: hidden;
+    }
+    #exp-bar-fill { height: 100%; width: 0%; background: linear-gradient(90deg,#ffcc00,#ff8800); transition: width .15s; }
+    #hud-skills { display: none; }
+    #hud-traits { display: flex; gap: 4px; margin-top: 4px; }
+    #hud-traits .trait-icon { width: 28px; height: 28px; }
+    #hud-traits .trait-icon img { width: 100%; height: 100%; object-fit: contain; }
+
+    /* === 升级 / 结算屏 === */
+    .levelup-inner, .result-inner {
+      position: absolute; inset: 0; display: flex; flex-direction: column;
+      align-items: center; justify-content: center; gap: 20px;
+      background: rgba(10,10,26,.85); color: #fff; text-align: center;
+    }
+    #levelup-choices { display: flex; gap: 18px; }
+    .levelup-btn {
+      width: 220px; min-height: 130px; display: flex; flex-direction: column;
+      align-items: center; justify-content: center; gap: 8px; padding: 16px;
+    }
+    .levelup-btn .upgrade-icon { width: 56px; height: 56px; object-fit: contain; }
+    .levelup-btn .upgrade-text { font-size: 14px; line-height: 1.4; }
+    .result-inner p { font-size: 18px; margin: 2px; }
+    .result-inner h2 { font-size: 36px; margin: 0; }
+  </style>
+</head>
+<body>
+  <div id="game-root">
+
+    <!-- 加载屏 -->
+    <div id="screen-loading" class="screen active">
+      <div class="loading-inner">
+        <h1 class="game-title">白蔷薇会战</h1>
+        <p class="loading-tip">载入中…</p>
+      </div>
+    </div>
+
+    <!-- 主菜单 -->
+    <div id="screen-menu" class="screen">
+      <div class="menu-inner">
+        <h1 class="game-title">白蔷薇会战</h1>
+        <div class="menu-buttons">
+          <button id="btn-new-game" class="menu-btn">新游戏</button>
+          <button id="btn-continue" class="menu-btn">继续游戏</button>
+          <button id="btn-battle-test" class="menu-btn">战斗测试</button>
+          <button id="btn-settings" class="menu-btn">设置</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- 课程选择（MVP 占位骨架，下一步接入 courses.json 真实数据） -->
+    <div id="screen-course-select" class="screen">
+      <div class="screen-header">
+        <h2 class="screen-title">课程选择</h2>
+      </div>
+      <div class="course-select-body">
+        <p id="course-select-hint">每周选择 2 门课程</p>
+        <div id="course-list"></div>
+        <button id="btn-course-back" class="menu-btn">返回菜单</button>
+      </div>
+    </div>
+
+    <!-- 射击战斗屏（Canvas + HUD） -->
+    <div id="screen-battle" class="screen">
+      <canvas id="game-canvas" width="1280" height="720"></canvas>
+      <div id="battle-hud">
+        <div class="hud-top">
+          <span id="game-time">0:00</span>
+          <span id="kill-count">0</span>
+          <span id="player-level">1</span>
+        </div>
+        <div class="hud-bottom">
+          <div id="player-hp"><div id="player-hp-fill"></div><span id="player-hp-text"></span></div>
+          <div id="exp-bar"><div id="exp-bar-fill"></div></div>
+          <div id="hud-skills"></div>
+          <div id="hud-traits"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 升级选择屏 -->
+    <div id="screen-levelup" class="screen">
+      <div class="levelup-inner">
+        <h2>升级！选择强化</h2>
+        <div id="levelup-choices"></div>
+      </div>
+    </div>
+
+    <!-- 结算屏 -->
+    <div id="screen-result" class="screen">
+      <div class="result-inner">
+        <h2 id="result-title">战斗结束</h2>
+        <p>时间：<span id="result-time"></span></p>
+        <p>击杀：<span id="result-kills"></span></p>
+        <p>等级：<span id="result-level"></span></p>
+        <button id="btn-battle-return" class="menu-btn">返回</button>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- 诊断脚本：把静默失败变成可见错误（解决“界面没反应但不知为何”） -->
+  <script>
+    (function () {
+      function ensureEl() {
+        var el = document.getElementById('fatal-error');
+        if (!el) {
+          el = document.createElement('div');
+          el.id = 'fatal-error';
+          el.style.cssText = 'position:fixed;inset:0;z-index:99999;background:#150010;color:#ff9bb0;font:13px/1.6 monospace;padding:24px;white-space:pre-wrap;overflow:auto';
+          (document.body || document.documentElement).appendChild(el);
+        }
+        return el;
+      }
+      window.__showFatal = function (msg) {
+        ensureEl().textContent += '\n[错误] ' + msg;
+      };
+      // 冒泡阶段：运行时错误
+      window.addEventListener('error', function (e) {
+        if (e.message) window.__showFatal('运行时: ' + e.message + (e.filename ? ' @ ' + e.filename + ':' + e.lineno : ''));
+      });
+      // 捕获阶段：资源加载错误（模块 404/CORS/解析 —— 不冒泡，只在捕获阶段可见）
+      window.addEventListener('error', function (e) {
+        if (!e.message && e.target && e.target.tagName) {
+          window.__showFatal('资源加载失败: ' + (e.target.src || e.target.href || e.target.tagName));
+          window.__resourceError = true;
+        }
+      }, true);
+      window.addEventListener('unhandledrejection', function (e) {
+        var r = e.reason;
+        window.__showFatal('Promise 未处理: ' + (r && r.message ? r.message : r));
+      });
+      if (location.protocol === 'file:') {
+        window.__showFatal('⚠ 检测到 file:// 协议。ES Module 在 file:// 下会被浏览器 CORS 拦截，脚本无法运行 → 界面无反应。\n正确启动方式：\n  cd 白蔷薇会战-v2\n  node server.js\n  浏览器访问 http://localhost:8080');
+      }
+      // 游戏成功启动后自动隐藏诊断覆盖层（即使前面记录过 main.js 加载失败的信息）
+      var __hideTimer = setInterval(function () {
+        if (window.__gameStarted) {
+          var fe = document.getElementById('fatal-error');
+          if (fe) fe.style.display = 'none';
+          clearInterval(__hideTimer);
+        }
+      }, 300);
+      setTimeout(function () { clearInterval(__hideTimer); }, 8000);
+
+      setTimeout(function () {
+        if (!window.__gameStarted) {
+          if (window.__moduleLoaded) {
+            window.__showFatal('⚠ 模块已加载但 init() 未完成（__gameStarted 未置位）。init() 内部可能抛异常。');
+          } else {
+            window.__showFatal('⚠ 游戏脚本 2.5 秒内未初始化。\n主模块 js/main.js 未执行（ES Module 加载/执行失败）。\n检查 F12 Console 红字报错，或尝试用真实浏览器（Chrome/Edge）打开 http://localhost:8080（内置预览面板可能不支持 ES Module）。\n启动命令：node server.js → http://localhost:8080');
+          }
+        }
+      }, 2500);
+    })();
+  </script>
+
+  <!-- 启动器：先试 ES Module（真浏览器走这条 → 完整功能含战斗），
+       失败/不支持则 fallback 到单文件 bundle（webview 兼容版，战斗按钮会提示）。 -->
+  <script>
+    (function () {
+      window.loadBundle = function loadBundle() {
+        if (window.__bundleLoaded) return;
+        window.__bundleLoaded = true;
+        console.warn('[启动器] ES Module 不可用，回退到单文件 bundle（不含战斗小游戏）');
+        var b = document.createElement('script');
+        b.src = 'dist/wr-bundle.js';
+        b.onerror = function () {
+          window.__showFatal && window.__showFatal('❌ bundle 也加载失败：dist/wr-bundle.js');
+        };
+        document.body.appendChild(b);
+      };
+
+      // 探测：注入一个 type=module 的脚本，看实际是否被解析（不依赖动态 import 语法）
+      var probe = document.createElement('script');
+      probe.type = 'module';
+      probe.textContent = 'window.__ESM_OK = true;';
+      probe.onerror = function () { window.__ESM_OK = false; };
+      document.head.appendChild(probe);
+
+      setTimeout(function () {
+        if (window.__ESM_OK !== true) window.loadBundle();
+      }, 80);
+
+      // 如果 2.5 秒后游戏仍未启动，也回退到 bundle（兜底）
+      setTimeout(function () {
+        if (!window.__gameStarted && !window.__bundleLoaded) window.loadBundle();
+      }, 2500);
+    })();
+  </script>
+
+  <!-- 主游戏模块（ES Module，真浏览器走这条） -->
+  <script type="module" src="js/main.js"
+          onerror="window.__showFatal&&window.__showFatal('❌ 模块 js/main.js 加载失败，回退到 bundle...'); window.loadBundle(); return false;"></script>
+</body>
+</html>

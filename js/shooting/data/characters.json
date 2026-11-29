@@ -1,0 +1,18 @@
+[
+  {"id": "INTJ","name": "建筑师","desc": "战略家，善于长期规划","baseHP": 100,"atk": 12,"def": 5,"spd": 3.5,"skill": "architect"},
+  {"id": "INTP","name": "逻辑家","desc": "发明家，热爱理论分析","baseHP": 80,"atk": 15,"def": 3,"spd": 3.2,"skill": "logician"},
+  {"id": "ENTJ","name": "指挥官","desc": "天生的领导者","baseHP": 110,"atk": 14,"def": 6,"spd": 3.0,"skill": "commander"},
+  {"id": "ENTP","name": "辩论家","desc": "挑战者，享受思维碰撞","baseHP": 90,"atk": 13,"def": 4,"spd": 3.8,"skill": "debater"},
+  {"id": "INFJ","name": "提倡者","desc": "安静的理想主义者","baseHP": 85,"atk": 11,"def": 4,"spd": 3.3,"skill": "advocate"},
+  {"id": "INFP","name": "调停者","desc": "诗意的善良者","baseHP": 75,"atk": 10,"def": 3,"spd": 3.6,"skill": "mediator"},
+  {"id": "ENFJ","name": "主人公","desc": "有魅力的领袖","baseHP": 95,"atk": 12,"def": 5,"spd": 3.4,"skill": "protagonist"},
+  {"id": "ENFP","name": "竞选者","desc": "热情的创造者","baseHP": 80,"atk": 11,"def": 3,"spd": 4.0,"skill": "campaigner"},
+  {"id": "ISTJ","name": "物流师","desc": "务实可靠的守护者","baseHP": 120,"atk": 10,"def": 8,"spd": 2.8,"skill": "logistician"},
+  {"id": "ISFJ","name": "守卫者","desc": "温暖的照顾者","baseHP": 115,"atk": 8,"def": 7,"spd": 2.9,"skill": "defender"},
+  {"id": "ESTJ","name": "总经理","desc": "高效的管理者","baseHP": 105,"atk": 13,"def": 6,"spd": 3.1,"skill": "executive"},
+  {"id": "ESFJ","name": "执政官","desc": "热心的协助者","baseHP": 100,"atk": 9,"def": 5,"spd": 3.3,"skill": "consul"},
+  {"id": "ISTP","name": "鉴赏家","desc": "大胆的实践者","baseHP": 95,"atk": 14,"def": 4,"spd": 3.7,"skill": "virtuoso"},
+  {"id": "ISFP","name": "探险家","desc": "灵活的艺术家","baseHP": 85,"atk": 12,"def": 3,"spd": 3.9,"skill": "adventurer"},
+  {"id": "ESTP","name": "企业家","desc": "精力充沛的行动者","baseHP": 100,"atk": 13,"def": 4,"spd": 4.2,"skill": "entrepreneur"},
+  {"id": "ESFP","name": "表演者","desc": "自发的娱乐者","baseHP": 90,"atk": 11,"def": 3,"spd": 4.1,"skill": "entertainer"}
+]

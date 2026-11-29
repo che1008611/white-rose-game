@@ -1,0 +1,258 @@
+{
+  "INTJ": {
+    "basic": { "name": "战略打击", "desc": "发射穿透性战术飞弹", "icon": "Uskill_INTJ_Basic", "type": "projectile", "dmgMult": 1.2, "cooldown": 0.9, "pierce": true },
+    "yang": [
+      { "name": "系统过载", "desc": "攻击速度 +25%", "icon": "Uskill_INTJ_Yang_1", "apply": "atkSpeed", "value": 0.25 },
+      { "name": "精确瞄准", "desc": "暴击率 +15%", "icon": "Uskill_INTJ_Yang_2", "apply": "critRate", "value": 0.15 },
+      { "name": "火力压制", "desc": "攻击力 +30%", "icon": "Uskill_INTJ_Yang_3", "apply": "atkMult", "value": 0.3 },
+      { "name": "弹幕扩展", "desc": "+1 子弹", "icon": "Uskill_INTJ_Yang_4", "apply": "extraProjectiles", "value": 1 }
+    ],
+    "yin": [
+      { "name": "战术护盾", "desc": "受伤后无敌 +0.3s", "icon": "Uskill_INTJ_Yin_1", "apply": "invincibleBonus", "value": 0.3 },
+      { "name": "能量回收", "desc": "击杀回血 5", "icon": "Uskill_INTJ_Yin_2", "apply": "onKillHeal", "value": 5 },
+      { "name": "战略撤退", "desc": "移速 +15%", "icon": "Uskill_INTJ_Yin_3", "apply": "spdMult", "value": 0.15 },
+      { "name": "备用系统", "desc": "最大 HP +25", "icon": "Uskill_INTJ_Yin_4", "apply": "bonusHp", "value": 25 }
+    ],
+    "final": { "name": "完美战略", "desc": "8秒内所有攻击暴击", "icon": "Uskill_INTJ_Final", "duration": 8 }
+  },
+  "INTP": {
+    "basic": { "name": "逻辑飞弹", "desc": "发射追踪飞弹", "icon": "Uskill_INTP_Basic", "type": "homing", "dmgMult": 0.9, "cooldown": 0.7 },
+    "yang": [
+      { "name": "创新算法", "desc": "攻击力 +25%", "icon": "Uskill_INTP_Yang_1", "apply": "atkMult", "value": 0.25 },
+      { "name": "系统优化", "desc": "攻击速度 +20%", "icon": "Uskill_INTP_Yang_2", "apply": "atkSpeed", "value": 0.2 },
+      { "name": "理论突破", "desc": "子弹伤害 +40%", "icon": "Uskill_INTP_Yang_3", "apply": "projectileDmg", "value": 0.4 },
+      { "name": "连锁反应", "desc": "子弹弹射 +2次", "icon": "Uskill_INTP_Yang_4", "apply": "bounce", "value": 2 }
+    ],
+    "yin": [
+      { "name": "逻辑防线", "desc": "防御 +3", "icon": "Uskill_INTP_Yin_1", "apply": "bonusDef", "value": 3 },
+      { "name": "理论护盾", "desc": "受伤无敌 +0.2s", "icon": "Uskill_INTP_Yin_2", "apply": "invincibleBonus", "value": 0.2 },
+      { "name": "数据分析", "desc": "经验获取 +20%", "icon": "Uskill_INTP_Yin_3", "apply": "expMult", "value": 0.2 },
+      { "name": "备用方案", "desc": "最大 HP +20", "icon": "Uskill_INTP_Yin_4", "apply": "bonusHp", "value": 20 }
+    ],
+    "final": { "name": "绝对逻辑", "desc": "5秒内无限弹药", "icon": "Uskill_INTP_Final", "duration": 5 }
+  },
+  "ENTJ": {
+    "basic": { "name": "指挥炮击", "desc": "发射高伤害炮击", "icon": "Uskill_ENTJ_Basic", "type": "projectile", "dmgMult": 1.5, "cooldown": 1.1 },
+    "yang": [
+      { "name": "先发制人", "desc": "攻击力 +35%", "icon": "Uskill_ENTJ_Yang_1", "apply": "atkMult", "value": 0.35 },
+      { "name": "火力覆盖", "desc": "+1 子弹", "icon": "Uskill_ENTJ_Yang_2", "apply": "extraProjectiles", "value": 1 },
+      { "name": "战略部署", "desc": "攻击范围 +20%", "icon": "Uskill_ENTJ_Yang_3", "apply": "rangeMult", "value": 0.2 },
+      { "name": "全力出击", "desc": "暴击伤害 +50%", "icon": "Uskill_ENTJ_Yang_4", "apply": "critDmg", "value": 0.5 }
+    ],
+    "yin": [
+      { "name": "指挥官之盾", "desc": "防御 +5", "icon": "Uskill_ENTJ_Yin_1", "apply": "bonusDef", "value": 5 },
+      { "name": "铁血纪律", "desc": "受伤无敌 +0.3s", "icon": "Uskill_ENTJ_Yin_2", "apply": "invincibleBonus", "value": 0.3 },
+      { "name": "战术转移", "desc": "移速 +10%", "icon": "Uskill_ENTJ_Yin_3", "apply": "spdMult", "value": 0.1 },
+      { "name": "后勤保障", "desc": "击杀回血 8", "icon": "Uskill_ENTJ_Yin_4", "apply": "onKillHeal", "value": 8 }
+    ],
+    "final": { "name": "总攻命令", "desc": "10秒内全属性 +50%", "icon": "Uskill_ENTJ_Final", "duration": 10 }
+  },
+  "ENTP": {
+    "basic": { "name": "辩论飞弹", "desc": "发射可弹射飞弹", "icon": "Uskill_ENTP_Basic", "type": "bounce", "dmgMult": 0.8, "cooldown": 0.6, "bounces": 3 },
+    "yang": [
+      { "name": "巧舌如簧", "desc": "攻速 +30%", "icon": "Uskill_ENTP_Yang_1", "apply": "atkSpeed", "value": 0.3 },
+      { "name": "思维跳跃", "desc": "子弹弹射 +3", "icon": "Uskill_ENTP_Yang_2", "apply": "bounce", "value": 3 },
+      { "name": "诡辩", "desc": "暴击率 +12%", "icon": "Uskill_ENTP_Yang_3", "apply": "critRate", "value": 0.12 },
+      { "name": "头脑风暴", "desc": "攻击力 +20%", "icon": "Uskill_ENTP_Yang_4", "apply": "atkMult", "value": 0.2 }
+    ],
+    "yin": [
+      { "name": "转移话题", "desc": "闪避 +10%", "icon": "Uskill_ENTP_Yin_1", "apply": "dodge", "value": 0.1 },
+      { "name": "逆向思维", "desc": "受伤无敌 +0.25s", "icon": "Uskill_ENTP_Yin_2", "apply": "invincibleBonus", "value": 0.25 },
+      { "name": "逻辑漏洞", "desc": "敌人移速 -10%", "icon": "Uskill_ENTP_Yin_3", "apply": "enemySlow", "value": 0.1 },
+      { "name": "应急方案", "desc": "最大 HP +15", "icon": "Uskill_ENTP_Yin_4", "apply": "bonusHp", "value": 15 }
+    ],
+    "final": { "name": "无限辩论", "desc": "6秒内子弹无限弹射", "icon": "Uskill_ENTP_Final", "duration": 6 }
+  },
+  "INFJ": {
+    "basic": { "name": "意念冲击", "desc": "发射精神冲击波", "icon": "Uskill_INFJ_Basic", "type": "projectile", "dmgMult": 1.3, "cooldown": 1.0 },
+    "yang": [
+      { "name": "洞察先机", "desc": "暴击率 +18%", "icon": "Uskill_INFJ_Yang_1", "apply": "critRate", "value": 0.18 },
+      { "name": "心灵共鸣", "desc": "攻击力 +25%", "icon": "Uskill_INFJ_Yang_2", "apply": "atkMult", "value": 0.25 },
+      { "name": "预知未来", "desc": "闪避 +15%", "icon": "Uskill_INFJ_Yang_3", "apply": "dodge", "value": 0.15 },
+      { "name": "精神爆发", "desc": "攻击范围 +30%", "icon": "Uskill_INFJ_Yang_4", "apply": "rangeMult", "value": 0.3 }
+    ],
+    "yin": [
+      { "name": "理想之盾", "desc": "防御 +4", "icon": "Uskill_INFJ_Yin_1", "apply": "bonusDef", "value": 4 },
+      { "name": "心灵护盾", "desc": "受伤无敌 +0.3s", "icon": "Uskill_INFJ_Yin_2", "apply": "invincibleBonus", "value": 0.3 },
+      { "name": "和平使者", "desc": "经验获取 +15%", "icon": "Uskill_INFJ_Yin_3", "apply": "expMult", "value": 0.15 },
+      { "name": "内在力量", "desc": "最大 HP +30", "icon": "Uskill_INFJ_Yin_4", "apply": "bonusHp", "value": 30 }
+    ],
+    "final": { "name": "集体潜意识", "desc": "8秒内全队无敌", "icon": "Uskill_INFJ_Final", "duration": 8 }
+  },
+  "INFP": {
+    "basic": { "name": "幻想飞弹", "desc": "发射彩色幻象飞弹", "icon": "Uskill_INFP_Basic", "type": "projectile", "dmgMult": 1.0, "cooldown": 0.8 },
+    "yang": [
+      { "name": "创意迸发", "desc": "攻击力 +20%", "icon": "Uskill_INFP_Yang_1", "apply": "atkMult", "value": 0.2 },
+      { "name": "白日梦", "desc": "每秒回复 2 HP", "icon": "Uskill_INFP_Yang_2", "apply": "hpRegen", "value": 2 },
+      { "name": "理想世界", "desc": "+1 子弹", "icon": "Uskill_INFP_Yang_3", "apply": "extraProjectiles", "value": 1 },
+      { "name": "诗与远方", "desc": "移速 +20%", "icon": "Uskill_INFP_Yang_4", "apply": "spdMult", "value": 0.2 }
+    ],
+    "yin": [
+      { "name": "心灵避风港", "desc": "闪避 +12%", "icon": "Uskill_INFP_Yin_1", "apply": "dodge", "value": 0.12 },
+      { "name": "感性之力", "desc": "受伤无敌 +0.2s", "icon": "Uskill_INFP_Yin_2", "apply": "invincibleBonus", "value": 0.2 },
+      { "name": "温暖之光", "desc": "击杀回血 4", "icon": "Uskill_INFP_Yin_3", "apply": "onKillHeal", "value": 4 },
+      { "name": "纯真之心", "desc": "最大 HP +20", "icon": "Uskill_INFP_Yin_4", "apply": "bonusHp", "value": 20 }
+    ],
+    "final": { "name": "梦想成真", "desc": "6秒内子弹自动追踪", "icon": "Uskill_INFP_Final", "duration": 6 }
+  },
+  "ENFJ": {
+    "basic": { "name": "鼓舞之光", "desc": "发射治愈鼓励弹", "icon": "Uskill_ENFJ_Basic", "type": "projectile", "dmgMult": 0.9, "cooldown": 0.8, "healOnHit": 1 },
+    "yang": [
+      { "name": "领导力", "desc": "攻击力 +30%", "icon": "Uskill_ENFJ_Yang_1", "apply": "atkMult", "value": 0.3 },
+      { "name": "激励人心", "desc": "全队攻速 +15%", "icon": "Uskill_ENFJ_Yang_2", "apply": "atkSpeed", "value": 0.15 },
+      { "name": "魅力四射", "desc": "暴击率 +15%", "icon": "Uskill_ENFJ_Yang_3", "apply": "critRate", "value": 0.15 },
+      { "name": "感召力", "desc": "经验获取 +25%", "icon": "Uskill_ENFJ_Yang_4", "apply": "expMult", "value": 0.25 }
+    ],
+    "yin": [
+      { "name": "守护之盾", "desc": "防御 +5", "icon": "Uskill_ENFJ_Yin_1", "apply": "bonusDef", "value": 5 },
+      { "name": "共情之墙", "desc": "最大 HP +35", "icon": "Uskill_ENFJ_Yin_2", "apply": "bonusHp", "value": 35 },
+      { "name": "无私奉献", "desc": "击杀回血 6", "icon": "Uskill_ENFJ_Yin_3", "apply": "onKillHeal", "value": 6 },
+      { "name": "精神支柱", "desc": "受伤无敌 +0.3s", "icon": "Uskill_ENFJ_Yin_4", "apply": "invincibleBonus", "value": 0.3 }
+    ],
+    "final": { "name": "英雄崛起", "desc": "8秒内全属性大幅提升", "icon": "Uskill_ENFJ_Final", "duration": 8 }
+  },
+  "ENFP": {
+    "basic": { "name": "热情火花", "desc": "发射快速连发火花", "icon": "Uskill_ENFP_Basic", "type": "rapid", "dmgMult": 0.6, "cooldown": 0.4, "burstCount": 3 },
+    "yang": [
+      { "name": "无限热情", "desc": "攻速 +35%", "icon": "Uskill_ENFP_Yang_1", "apply": "atkSpeed", "value": 0.35 },
+      { "name": "创意无限", "desc": "+2 子弹", "icon": "Uskill_ENFP_Yang_2", "apply": "extraProjectiles", "value": 2 },
+      { "name": "社交达人", "desc": "经验获取 +30%", "icon": "Uskill_ENFP_Yang_3", "apply": "expMult", "value": 0.3 },
+      { "name": "活力四射", "desc": "移速 +25%", "icon": "Uskill_ENFP_Yang_4", "apply": "spdMult", "value": 0.25 }
+    ],
+    "yin": [
+      { "name": "乐观护盾", "desc": "闪避 +10%", "icon": "Uskill_ENFP_Yin_1", "apply": "dodge", "value": 0.1 },
+      { "name": "自由之翼", "desc": "移速 +10%", "icon": "Uskill_ENFP_Yin_2", "apply": "spdMult", "value": 0.1 },
+      { "name": "快乐分享", "desc": "击杀回血 5", "icon": "Uskill_ENFP_Yin_3", "apply": "onKillHeal", "value": 5 },
+      { "name": "冒险精神", "desc": "最大 HP +15", "icon": "Uskill_ENFP_Yin_4", "apply": "bonusHp", "value": 15 }
+    ],
+    "final": { "name": "狂欢时刻", "desc": "6秒内攻速翻倍", "icon": "Uskill_ENFP_Final", "duration": 6 }
+  },
+  "ISTJ": {
+    "basic": { "name": "稳定射击", "desc": "发射稳定可靠弹", "icon": "Uskill_ISTJ_Basic", "type": "projectile", "dmgMult": 1.1, "cooldown": 0.9 },
+    "yang": [
+      { "name": "按部就班", "desc": "防御 +6", "icon": "Uskill_ISTJ_Yang_1", "apply": "bonusDef", "value": 6 },
+      { "name": "坚持不懈", "desc": "最大 HP +40", "icon": "Uskill_ISTJ_Yang_2", "apply": "bonusHp", "value": 40 },
+      { "name": "稳扎稳打", "desc": "攻击力 +20%", "icon": "Uskill_ISTJ_Yang_3", "apply": "atkMult", "value": 0.2 },
+      { "name": "传统之力", "desc": "暴击伤害 +40%", "icon": "Uskill_ISTJ_Yang_4", "apply": "critDmg", "value": 0.4 }
+    ],
+    "yin": [
+      { "name": "钢铁意志", "desc": "防御 +4", "icon": "Uskill_ISTJ_Yin_1", "apply": "bonusDef", "value": 4 },
+      { "name": "尽职尽责", "desc": "受伤无敌 +0.3s", "icon": "Uskill_ISTJ_Yin_2", "apply": "invincibleBonus", "value": 0.3 },
+      { "name": "可靠后盾", "desc": "击杀回血 7", "icon": "Uskill_ISTJ_Yin_3", "apply": "onKillHeal", "value": 7 },
+      { "name": "后勤大师", "desc": "经验获取 +15%", "icon": "Uskill_ISTJ_Yin_4", "apply": "expMult", "value": 0.15 }
+    ],
+    "final": { "name": "坚不可摧", "desc": "10秒内防御翻倍", "icon": "Uskill_ISTJ_Final", "duration": 10 }
+  },
+  "ISFJ": {
+    "basic": { "name": "守护飞弹", "desc": "发射守护能量弹", "icon": "Uskill_ISFJ_Basic", "type": "projectile", "dmgMult": 0.8, "cooldown": 0.7 },
+    "yang": [
+      { "name": "温暖守护", "desc": "每秒回复 3 HP", "icon": "Uskill_ISFJ_Yang_1", "apply": "hpRegen", "value": 3 },
+      { "name": "坚定守护", "desc": "防御 +5", "icon": "Uskill_ISFJ_Yang_2", "apply": "bonusDef", "value": 5 },
+      { "name": "温柔之光", "desc": "最大 HP +30", "icon": "Uskill_ISFJ_Yang_3", "apply": "bonusHp", "value": 30 },
+      { "name": "默默付出", "desc": "击杀回血 8", "icon": "Uskill_ISFJ_Yang_4", "apply": "onKillHeal", "value": 8 }
+    ],
+    "yin": [
+      { "name": "无私之盾", "desc": "受伤无敌 +0.3s", "icon": "Uskill_ISFJ_Yin_1", "apply": "invincibleBonus", "value": 0.3 },
+      { "name": "细心照料", "desc": "HP回复 +2/s", "icon": "Uskill_ISFJ_Yin_2", "apply": "hpRegen", "value": 2 },
+      { "name": "记忆珍藏", "desc": "经验获取 +20%", "icon": "Uskill_ISFJ_Yin_3", "apply": "expMult", "value": 0.2 },
+      { "name": "忠诚之心", "desc": "最大 HP +25", "icon": "Uskill_ISFJ_Yin_4", "apply": "bonusHp", "value": 25 }
+    ],
+    "final": { "name": "终极守护", "desc": "8秒内免疫伤害", "icon": "Uskill_ISFJ_Final", "duration": 8 }
+  },
+  "ESTJ": {
+    "basic": { "name": "执行炮击", "desc": "发射高效执行弹", "icon": "Uskill_ESTJ_Basic", "type": "projectile", "dmgMult": 1.3, "cooldown": 1.0 },
+    "yang": [
+      { "name": "效率至上", "desc": "攻速 +25%", "icon": "Uskill_ESTJ_Yang_1", "apply": "atkSpeed", "value": 0.25 },
+      { "name": "强制执行", "desc": "攻击力 +35%", "icon": "Uskill_ESTJ_Yang_2", "apply": "atkMult", "value": 0.35 },
+      { "name": "规则之力", "desc": "暴击率 +15%", "icon": "Uskill_ESTJ_Yang_3", "apply": "critRate", "value": 0.15 },
+      { "name": "铁腕手段", "desc": "暴击伤害 +40%", "icon": "Uskill_ESTJ_Yang_4", "apply": "critDmg", "value": 0.4 }
+    ],
+    "yin": [
+      { "name": "制度之盾", "desc": "防御 +5", "icon": "Uskill_ESTJ_Yin_1", "apply": "bonusDef", "value": 5 },
+      { "name": "严明纪律", "desc": "受伤无敌 +0.25s", "icon": "Uskill_ESTJ_Yin_2", "apply": "invincibleBonus", "value": 0.25 },
+      { "name": "成果导向", "desc": "击杀回血 6", "icon": "Uskill_ESTJ_Yin_3", "apply": "onKillHeal", "value": 6 },
+      { "name": "资源管理", "desc": "经验获取 +20%", "icon": "Uskill_ESTJ_Yin_4", "apply": "expMult", "value": 0.2 }
+    ],
+    "final": { "name": "全面执行", "desc": "8秒内全属性 +40%", "icon": "Uskill_ESTJ_Final", "duration": 8 }
+  },
+  "ESFJ": {
+    "basic": { "name": "友善飞弹", "desc": "发射友善协助弹", "icon": "Uskill_ESFJ_Basic", "type": "projectile", "dmgMult": 0.7, "cooldown": 0.6 },
+    "yang": [
+      { "name": "热情帮助", "desc": "全队回血 +3/s", "icon": "Uskill_ESFJ_Yang_1", "apply": "hpRegen", "value": 3 },
+      { "name": "团结力量", "desc": "防御 +5", "icon": "Uskill_ESFJ_Yang_2", "apply": "bonusDef", "value": 5 },
+      { "name": "社区精神", "desc": "击杀回血 7", "icon": "Uskill_ESFJ_Yang_3", "apply": "onKillHeal", "value": 7 },
+      { "name": "慷慨大度", "desc": "经验获取 +25%", "icon": "Uskill_ESFJ_Yang_4", "apply": "expMult", "value": 0.25 }
+    ],
+    "yin": [
+      { "name": "温暖拥抱", "desc": "最大 HP +30", "icon": "Uskill_ESFJ_Yin_1", "apply": "bonusHp", "value": 30 },
+      { "name": "细心呵护", "desc": "受伤无敌 +0.3s", "icon": "Uskill_ESFJ_Yin_2", "apply": "invincibleBonus", "value": 0.3 },
+      { "name": "和睦邻里", "desc": "闪避 +8%", "icon": "Uskill_ESFJ_Yin_3", "apply": "dodge", "value": 0.08 },
+      { "name": "可靠伙伴", "desc": "HP回复 +2/s", "icon": "Uskill_ESFJ_Yin_4", "apply": "hpRegen", "value": 2 }
+    ],
+    "final": { "name": "万众一心", "desc": "10秒内全员回复", "icon": "Uskill_ESFJ_Final", "duration": 10 }
+  },
+  "ISTP": {
+    "basic": { "name": "精准打击", "desc": "发射高精度穿甲弹", "icon": "Uskill_ISTP_Basic", "type": "projectile", "dmgMult": 1.4, "cooldown": 1.0, "pierce": true },
+    "yang": [
+      { "name": "机械精通", "desc": "暴击率 +20%", "icon": "Uskill_ISTP_Yang_1", "apply": "critRate", "value": 0.2 },
+      { "name": "临场发挥", "desc": "闪避 +15%", "icon": "Uskill_ISTP_Yang_2", "apply": "dodge", "value": 0.15 },
+      { "name": "工具大师", "desc": "攻击力 +25%", "icon": "Uskill_ISTP_Yang_3", "apply": "atkMult", "value": 0.25 },
+      { "name": "实践出真知", "desc": "攻速 +20%", "icon": "Uskill_ISTP_Yang_4", "apply": "atkSpeed", "value": 0.2 }
+    ],
+    "yin": [
+      { "name": "机械护盾", "desc": "防御 +4", "icon": "Uskill_ISTP_Yin_1", "apply": "bonusDef", "value": 4 },
+      { "name": "应急处理", "desc": "受伤无敌 +0.2s", "icon": "Uskill_ISTP_Yin_2", "apply": "invincibleBonus", "value": 0.2 },
+      { "name": "实用主义", "desc": "攻击吸血 5%", "icon": "Uskill_ISTP_Yin_3", "apply": "lifeSteal", "value": 0.05 },
+      { "name": "升级改造", "desc": "最大 HP +20", "icon": "Uskill_ISTP_Yin_4", "apply": "bonusHp", "value": 20 }
+    ],
+    "final": { "name": "完美机械", "desc": "8秒内暴击率翻倍", "icon": "Uskill_ISTP_Final", "duration": 8 }
+  },
+  "ISFP": {
+    "basic": { "name": "艺术飞弹", "desc": "发射彩色艺术弹", "icon": "Uskill_ISFP_Basic", "type": "projectile", "dmgMult": 0.9, "cooldown": 0.7 },
+    "yang": [
+      { "name": "色彩爆发", "desc": "攻击力 +20%", "icon": "Uskill_ISFP_Yang_1", "apply": "atkMult", "value": 0.2 },
+      { "name": "灵感闪现", "desc": "移速 +25%", "icon": "Uskill_ISFP_Yang_2", "apply": "spdMult", "value": 0.25 },
+      { "name": "自由创作", "desc": "+1 子弹", "icon": "Uskill_ISFP_Yang_3", "apply": "extraProjectiles", "value": 1 },
+      { "name": "艺术鉴赏", "desc": "经验获取 +20%", "icon": "Uskill_ISFP_Yang_4", "apply": "expMult", "value": 0.2 }
+    ],
+    "yin": [
+      { "name": "美学护盾", "desc": "闪避 +12%", "icon": "Uskill_ISFP_Yin_1", "apply": "dodge", "value": 0.12 },
+      { "name": "宁静之心", "desc": "每秒回复 2 HP", "icon": "Uskill_ISFP_Yin_2", "apply": "hpRegen", "value": 2 },
+      { "name": "自然之力", "desc": "最大 HP +20", "icon": "Uskill_ISFP_Yin_3", "apply": "bonusHp", "value": 20 },
+      { "name": "和谐共生", "desc": "受伤无敌 +0.2s", "icon": "Uskill_ISFP_Yin_4", "apply": "invincibleBonus", "value": 0.2 }
+    ],
+    "final": { "name": "艺术爆发", "desc": "6秒内移速翻倍+无敌", "icon": "Uskill_ISFP_Final", "duration": 6 }
+  },
+  "ESTP": {
+    "basic": { "name": "冒险射击", "desc": "发射快速冒险弹", "icon": "Uskill_ESTP_Basic", "type": "rapid", "dmgMult": 0.7, "cooldown": 0.5, "burstCount": 2 },
+    "yang": [
+      { "name": "大胆冒险", "desc": "攻速 +30%", "icon": "Uskill_ESTP_Yang_1", "apply": "atkSpeed", "value": 0.3 },
+      { "name": "风险投资", "desc": "暴击率 +18%", "icon": "Uskill_ESTP_Yang_2", "apply": "critRate", "value": 0.18 },
+      { "name": "行动至上", "desc": "移速 +30%", "icon": "Uskill_ESTP_Yang_3", "apply": "spdMult", "value": 0.3 },
+      { "name": "机会主义者", "desc": "暴击伤害 +50%", "icon": "Uskill_ESTP_Yang_4", "apply": "critDmg", "value": 0.5 }
+    ],
+    "yin": [
+      { "name": "冒险护具", "desc": "防御 +3", "icon": "Uskill_ESTP_Yin_1", "apply": "bonusDef", "value": 3 },
+      { "name": "快速反应", "desc": "闪避 +15%", "icon": "Uskill_ESTP_Yin_2", "apply": "dodge", "value": 0.15 },
+      { "name": "街頭智慧", "desc": "击杀回血 5", "icon": "Uskill_ESTP_Yin_3", "apply": "onKillHeal", "value": 5 },
+      { "name": "突破极限", "desc": "最大 HP +20", "icon": "Uskill_ESTP_Yin_4", "apply": "bonusHp", "value": 20 }
+    ],
+    "final": { "name": "孤注一掷", "desc": "6秒内攻速移速翻倍", "icon": "Uskill_ESTP_Final", "duration": 6 }
+  },
+  "ESFP": {
+    "basic": { "name": "表演飞弹", "desc": "发射炫目表演弹", "icon": "Uskill_ESFP_Basic", "type": "projectile", "dmgMult": 0.8, "cooldown": 0.6 },
+    "yang": [
+      { "name": "舞台中央", "desc": "攻速 +25%", "icon": "Uskill_ESFP_Yang_1", "apply": "atkSpeed", "value": 0.25 },
+      { "name": "闪耀时刻", "desc": "暴击率 +15%", "icon": "Uskill_ESFP_Yang_2", "apply": "critRate", "value": 0.15 },
+      { "name": "万众瞩目", "desc": "经验获取 +30%", "icon": "Uskill_ESFP_Yang_3", "apply": "expMult", "value": 0.3 },
+      { "name": "热情表演", "desc": "攻击力 +20%", "icon": "Uskill_ESFP_Yang_4", "apply": "atkMult", "value": 0.2 }
+    ],
+    "yin": [
+      { "name": "聚光灯下", "desc": "闪避 +10%", "icon": "Uskill_ESFP_Yin_1", "apply": "dodge", "value": 0.1 },
+      { "name": "即兴发挥", "desc": "受伤无敌 +0.2s", "icon": "Uskill_ESFP_Yin_2", "apply": "invincibleBonus", "value": 0.2 },
+      { "name": "欢乐氛围", "desc": "击杀回血 6", "icon": "Uskill_ESFP_Yin_3", "apply": "onKillHeal", "value": 6 },
+      { "name": "生命力", "desc": "最大 HP +15", "icon": "Uskill_ESFP_Yin_4", "apply": "bonusHp", "value": 15 }
+    ],
+    "final": { "name": "盛大演出", "desc": "8秒内全属性 +50%", "icon": "Uskill_ESFP_Final", "duration": 8 }
+  }
+}

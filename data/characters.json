@@ -1,0 +1,51 @@
+{
+  "characters": [
+    {
+      "id": "heroine",
+      "name": "白蔷薇",
+      "title": "骑士团团长",
+      "description": "冷静而严厉的团长，对新人要求极高。",
+      "affinity": ["sword", "strategy"],
+      "portrait": "../assets/characters/heroine.png",
+      "bond_thresholds": [5, 10, 20, 30],
+      "bond_skill": "heroine_support"
+    },
+    {
+      "id": "luna",
+      "name": "露娜",
+      "title": "图书馆管理员",
+      "description": "沉默寡言的魔法天才，对禁书有执念。",
+      "affinity": ["magic"],
+      "portrait": "../assets/characters/luna.png",
+      "bond_thresholds": [5, 10, 20, 30],
+      "bond_skill": "luna_support"
+    },
+    {
+      "id": "kaito",
+      "name": "海斗",
+      "title": "战术教官",
+      "description": "实战派教官，喜欢用案例教学。",
+      "affinity": ["strategy", "sword"],
+      "portrait": "../assets/characters/kaito.png",
+      "bond_thresholds": [5, 10, 20, 30]
+    },
+    {
+      "id": "sakura",
+      "name": "樱花",
+      "title": "医务室负责人",
+      "description": "温柔的治疗术士，总是担心学生压力太大。",
+      "affinity": ["magic"],
+      "portrait": "../assets/characters/sakura.png",
+      "bond_thresholds": [5, 10, 20, 30]
+    },
+    {
+      "id": "ironheart",
+      "name": "铁心",
+      "title": "铁匠铺老板",
+      "description": "豪爽的铁匠大叔，说话直接但心肠热。",
+      "affinity": ["sword"],
+      "portrait": "../assets/characters/ironheart.png",
+      "bond_thresholds": [5, 10, 20, 30]
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+dist/
+assets/images/
+assets/audio/
+assets/fonts/
+*.log
+.env
+.env.*
+!.env.example
+node_modules/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,72 @@
+{
+  "battles": [
+    {
+      "id": "exam_week4",
+      "name": "第一月末考核",
+      "opponent": {
+        "name": "训练木桩",
+        "title": "学院考核专用木桩，用于测试基础战斗力",
+        "weakness": "fire",
+        "portrait": "../assets/characters/training_dummy.png"
+      },
+      "threshold": 30,
+      "rewards": {
+        "decisive_win": { "desc": "木桩被你一击粉碎，考官都站了起来。", "money": 80, "stress": -10, "title": "新月之星", "skill": "power_slash" },
+        "win": { "desc": "木桩出现明显裂痕，考核通过。", "money": 50, "stress": -5 },
+        "narrow_win": { "desc": "木桩勉强倒下，你喘着粗气。", "money": 30, "stress": 5 },
+        "lose": { "desc": "木桩纹丝不动。你需要更多训练。", "money": 0, "stress": 10 }
+      }
+    },
+    {
+      "id": "exam_week8",
+      "name": "第二月末考核",
+      "opponent": {
+        "name": "模拟魔像",
+        "title": "由魔法驱动的训练用魔像",
+        "weakness": "strategy",
+        "portrait": "../assets/characters/magic_golem.png"
+      },
+      "threshold": 60,
+      "rewards": {
+        "decisive_win": { "desc": "魔像的核心被你精准击碎。", "money": 100, "stress": -10, "title": "进阶新星" },
+        "win": { "desc": "魔像倒地，你成功通过考核。", "money": 70, "stress": -5 },
+        "narrow_win": { "desc": "魔像碎了，但你也伤痕累累。", "money": 40, "stress": 5 },
+        "lose": { "desc": "魔像还在活动。考核失败。", "money": 0, "stress": 15 }
+      }
+    },
+    {
+      "id": "exam_week12",
+      "name": "第三月末考核",
+      "opponent": {
+        "name": "幻影骑士",
+        "title": "由学院最强毕业生留下幻影",
+        "weakness": "physical",
+        "portrait": "../assets/characters/phantom_knight.png"
+      },
+      "threshold": 90,
+      "rewards": {
+        "decisive_win": { "desc": "幻影认可了你的实力，消散前向你行礼。", "money": 150, "stress": -15, "title": "准骑士" },
+        "win": { "desc": "幻影退去，你证明了自己的成长。", "money": 100, "stress": -5 },
+        "narrow_win": { "desc": "你赢了，但幻影的脸上没有认可。", "money": 60, "stress": 10 },
+        "lose": { "desc": "幻影的剑停在你咽喉前一寸。", "money": 0, "stress": 20 }
+      }
+    },
+    {
+      "id": "exam_week16",
+      "name": "最终考核",
+      "opponent": {
+        "name": "白蔷薇团长",
+        "title": "白蔷薇骑士团团长，亲自担任最终考官",
+        "weakness": "strategy",
+        "portrait": "../assets/characters/heroine.png"
+      },
+      "threshold": 120,
+      "rewards": {
+        "decisive_win": { "desc": "你接下团长十招，全场寂静。", "money": 300, "stress": -20, "title": "白蔷薇继承者", "skill": "heroine_support" },
+        "win": { "desc": "团长点头了。这是最高认可。", "money": 200, "stress": -10, "title": "骑士团新人" },
+        "narrow_win": { "desc": "你通过了考核，但团长没有笑。", "money": 120, "stress": 5 },
+        "lose": { "desc": "团长收剑转身。她说：'明年再来。'", "money": 0, "stress": 25 }
+      }
+    }
+  ]
+}
