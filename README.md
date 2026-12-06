@@ -1,6 +1,10 @@
 # 白蔷薇会战（网页版 v2）
 
-<img src="examples/readme-preview.webp" alt="白蔷薇会战场景素材" width="100%">
+<p align="center">
+  <img src="screenshots/01-menu.jpg" width="32%" alt="主菜单">
+  <img src="screenshots/02-course.jpg" width="32%" alt="课程选择">
+  <img src="screenshots/03-weekly.jpg" width="32%" alt="每周周报">
+</p>
 
 校园军事学院题材的「视觉小说 + 模拟经营」网页游戏，原生 HTML / CSS / JavaScript，不需要构建。
 
